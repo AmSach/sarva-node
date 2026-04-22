@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ComputePool Node Agent — Full Production Build
+Sarva Node Agent — Full Production Build
 Run this on any machine to join the compute pool.
 Works on Linux, macOS, Windows (via Docker or bare Python).
 """
@@ -192,7 +192,7 @@ def execute_generic_job(job, script):
 def main():
     print(f"""
     ╔══════════════════════════════════════╗
-    ║     ComputePool Node Agent v0.1     ║
+    ║     Sarva Node Agent v0.1     ║
     ║  Hub: {HUB_URL:<30}  ║
     ║  Node: {NODE_NAME:<29}  ║
     ╚══════════════════════════════════════╝
